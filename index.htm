@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background: rgb(235, 235, 255);
+        }
+        #cedvel1 ,  #cedvel2 ,  #cedvel3 ,  #cedvel4 ,  #cedvel5 ,  #cedvel6 , #cedvel7 ,#cedvel8 , #cedvel9 , #cedvel10 , #cedvel11 , #cedvel12 , #cedvel13 {
+            border-collapse: collapse;
+            text-align: center;
+            box-shadow: 0 0 19px rgb(200, 200, 255);
+            color: darkblue;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        td{
+            height: 50px;
+            width: 50px;
+            border: 1px solid #333;
+        }
+    </style>
+</head>
+<body style="display: flex; justify-content: center; align-items: center; flex-direction: column; gap: 20px;">
+   <!--Task 1-->
+    <table id="cedvel1"></table>
+
+    <script>
+        const cedvel1 = document.getElementById('cedvel1')
+        let kod = ''
+        let x = 1
+        for(let i = 1 ; i<=4 ; i++){
+            kod+='<tr>'
+                for(let j = 1 ; j <= 4 ; j++){
+                    x = (i+j)%2===0 ? 'darkblue' : ''
+                    kod+=`<td bgcolor="${x}"></td>`
+                }
+            kod+='</tr>'
+        }
+        cedvel1.innerHTML = kod
+    </script>
+
+    <!--Task 2-->
+    <table id="cedvel2"></table>
+
+        <script>
+            const cedvel2 = document.getElementById('cedvel2')
+            let kod2 = ''
+           for(let s= 1 ; s<=4 ; s++){
+                kod2+='<tr>'
+                  for(let b = 1 ; b <= 4; b++){
+                        if((s === 2 || s === 3) && (b === 2 || b === 3) ){
+                            kod2+='<td></td>'
+                        }
+                        else{
+                            kod2+=`<td bgcolor = "darkblue"></td>`
+                        }
+                    }
+                    kod2+='</tr>'
+            }
+            cedvel2.innerHTML = kod2
+        </script>
+
+
+<!--Task 3-->
+<table id="cedvel3"></table>
+        <script>
+            const cedvel3 = document.getElementById('cedvel3')
+            let kod3 = ''
+
+             for(let v = 1 ; v <=4; v++){
+                kod3+='<tr>'
+                   for(let h = 1 ; h <= 4; h++){
+                    if(h === 1 || h ===3){
+                        kod3+=`<td bgcolor = "darkblue"></td>`
+                    }
+                    else{
+                        kod3+=`<td></td>`
+                    }
+                    }
+                    kod3+='</tr>'
+            }
+            cedvel3.innerHTML= kod3
+        </script>
+
+        <!--Task 4-->
+
+        <table id="cedvel4"></table>
+        <script>
+            const cedvel4 = document.getElementById('cedvel4')
+            let kod4 = ''
+
+             for(let v = 1 ; v <=4; v++){
+                kod4+='<tr>'
+                   for(let h = 1 ; h <= 4; h++){
+                    if(v === 2 || v ===4){
+                        kod4+=`<td bgcolor = "darkblue"></td>`
+                    }
+                    else{
+                        kod4+=`<td></td>`
+                    }
+                    }
+                    kod4+='</tr>'
+            }
+            cedvel4.innerHTML= kod4
+        </script>
+
+        <!--Task 5-->
+        <table id="cedvel5"></table>
+        <script>
+            const cedvel5 = document.getElementById('cedvel5')
+            let kod5 = ''
+            for(let s = 1 ; s<=4 ;s++){
+                kod5+='<tr>'
+                    for(let t =1 ; t<=4; t++){
+                        if(t>=s){
+                            kod5+=`<td bgcolor="darkblue"></td>`
+                        }
+                        else{
+                            kod5+=`<td></td>`
+                        }
+                    }
+                    kod5+='</tr>'
+            }
+            cedvel5.innerHTML= kod5
+        </script>
+
+        <!--Task 6-->
+        <table id="cedvel6"></table>
+        <script>
+            const cedvel6 = document.getElementById('cedvel6')
+            let kod6 = ''
+            for(let s = 1 ; s<=4 ;s++){
+                kod6+='<tr>'
+                    for(let t =1 ; t<=4; t++){
+                        if(t<=s){
+                            kod6+=`<td bgcolor="darkblue"></td>`
+                        }
+                        else{
+                            kod6+=`<td></td>`
+                        }
+                    }
+                    kod6+='</tr>'
+            }
+            cedvel6.innerHTML= kod6
+        </script>
+
+       <!--Task 7-->
+       <table id="cedvel7"></table>
+       <script>
+        const cedvel7 = document.getElementById('cedvel7')
+        let kod7 =''
+        let x7 = 1
+
+        for(let s = 1 ; s<=5 ; s++){
+            kod7+='<tr>'
+               for(let t =1 ; t <= 5 ; t++){
+                let y7 =((s+t)%2===0) ? x7 : ''
+                if((s+t)%2) x7+=2 
+                kod7+=`<td>${y7}</td>`
+            }
+            kod7+='</tr>'
+        }
+        cedvel7.innerHTML = kod7
+       </script>
+
+
+<!--Task 8-->
+<table id="cedvel8"></table>
+       <script>
+            const cedvel8 = document.getElementById('cedvel8')
+            let kod8 = ''
+            let x8 =1
+            for(let s =1 ; s<= 5 ; s++){
+                kod8+='<tr>'
+                    for(let t =1 ; t<=5 ; t++){
+                        kod8+=`<td>${x8++}</td>`
+
+                    }
+                    kod8+='</tr>'
+            } 
+            cedvel8.innerHTML= kod8
+       </script>
+
+       <!--Task 9-->
+
+       <table id="cedvel9"></table>
+       <script>
+            const cedvel9 = document.getElementById('cedvel9')
+            let kod9 = ''
+            let x9 =1
+            let y9 =0
+            for(let s =1 ; s<= 5 ; s++){
+                kod9+='<tr>'
+                   for(let t =1 ; t<=5 ; t++){
+                      let z9 = ((s+t)%2===0) ? y9 : x9
+                    kod9+=`<td>${z9}</td>`
+                    }
+                    kod9+='</tr>'
+            } 
+            cedvel9.innerHTML= kod9
+       </script>
+
+       <!--Task 10-->
+        <table id="cedvel10"></table>
+       <script>
+            const cedvel10 = document.getElementById('cedvel10')
+            let kod10 = ''
+            let x10 =1
+            for(let s =1 ; s<= 5 ; s++){
+                kod10+='<tr>'
+                   for(let t =1 ; t<=5 ; t++){
+                    let y10 = ((t ===1 || t===3 || t===5))? t : ''
+                    kod10+=`<td>${y10}</td>`
+                    }
+                    kod10+='</tr>'
+            } 
+            cedvel10.innerHTML= kod10
+       </script>
+
+       <!--Task 11-->
+
+          <table id="cedvel11"></table>
+       <script>
+            const cedvel11 = document.getElementById('cedvel11')
+            let kod11 = ''
+            let x11 =1
+            for(let s =1 ; s<= 5 ; s++){
+                kod11+='<tr>'
+                   for(let t =1 ; t<=5 ; t++){
+                    kod11+=`<td>${t}</td>`
+                    }
+                    kod11+='</tr>'
+            } 
+            cedvel11.innerHTML= kod11
+       </script>
+
+       <!--Task 12-->
+          <table id="cedvel12"></table>
+       <script>
+            const cedvel12 = document.getElementById('cedvel12')
+            let kod12 = ''
+            let x12 =1
+            for(let s =1 ; s<= 5 ; s++){
+                kod12+='<tr>'
+                   for(let t =1 ; t<=5 ; t++){
+                    let y12 = (t<=s) ? t : ''
+                    kod12+=`<td>${y12}</td>`
+                    }
+                    kod12+='</tr>'
+            } 
+            cedvel12.innerHTML= kod12
+       </script>
+
+       <!--Task 13-->
+
+        <table id="cedvel13"></table>
+       <script>
+            const cedvel13 = document.getElementById('cedvel13')
+            let kod13 = ''
+            for(let s =1 ; s<= 5 ; s++){
+                let y13 =s
+                kod13+='<tr>'
+                   for(let t =1 ; t<=5 ; t++){
+                    kod13+=`<td>${y13}</td>`
+                    y13++
+                    }
+                    kod13+='</tr>'
+            } 
+            cedvel13.innerHTML= kod13
+       </script>
+
+
+</body>
+</html>
